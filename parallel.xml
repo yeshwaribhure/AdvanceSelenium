@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="DDT.DataProvider_DDT"/>
+      <class name="TestngFeautures.TestCase1"/>
+      <class name="DDT.ReadDataFormExcelFile"/>
+      <class name="Basic.TimeOut"/>
+      <class name="Basic.HybrideClass"/>
+      <class name="Basic.Prioritization"/>
+      <class name="Basic.CreatingDependency"/>
+      <class name="DDT.DifferentData"/>
+      <class name="Basic.IngnoreTestScript"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
